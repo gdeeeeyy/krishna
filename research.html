@@ -17,7 +17,18 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="site-title" href="index.html"><strong>Krishnakumar</strong> G D</a>
-      <nav class="site-nav" aria-label="Primary">
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <svg class="icon-menu" viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="4" y1="6" x2="20" y2="6" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="18" x2="20" y2="18" />
+        </svg>
+        <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
         <a href="index.html">About</a>
         <a href="research.html" aria-current="page">Research</a>
         <a href="publications.html">Publications</a>
@@ -103,6 +114,8 @@
       <a href="mailto:krishnaa14405@gmail.com">krishnaa14405@gmail.com</a>
     </div>
   </footer>
+
+  <script src="assets/js/main.js" defer></script>
 </body>
 
 </html>
