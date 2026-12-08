@@ -54,6 +54,7 @@ body {
   font-family: var(--font-serif);
   line-height: 1.65;
   text-rendering: optimizeLegibility;
+  -webkit-tap-highlight-color: rgba(196, 181, 253, 0.3);
 }
 
 .skip-link {
@@ -88,6 +89,20 @@ a {
 a:hover {
   color: var(--accent-hover);
   text-decoration: none;
+}
+
+a:active,
+.site-nav a:active,
+.icon-link:active,
+.cv-link:active,
+.btn-toggle:active,
+.nav-toggle:active {
+  color: var(--accent);
+}
+
+.cv-link:active,
+.btn-toggle:active {
+  border-color: var(--accent);
 }
 
 a:focus-visible,
@@ -179,6 +194,20 @@ button:focus-visible {
 .site-nav a:hover {
   color: var(--accent-hover);
   text-decoration: none;
+}
+
+a:active,
+.site-nav a:active,
+.icon-link:active,
+.cv-link:active,
+.btn-toggle:active,
+.nav-toggle:active {
+  color: var(--accent);
+}
+
+.cv-link:active,
+.btn-toggle:active {
+  border-color: var(--accent);
 }
 
 .site-nav a[aria-current="page"] {
