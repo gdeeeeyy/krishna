@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research — Krishnakumar Giriraj Dineshkumar</title>
+  <meta name="description"
+    content="Research projects by Krishnakumar Giriraj Dineshkumar in physics-informed machine learning, edge deployment, and fluid simulation.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="site-title" href="index.html"><strong>Krishnakumar</strong> G D</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">About</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="teaching.html">Teaching &amp; Leadership</a>
+        <a href="cv.pdf">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Research</h1>
+
+    <section aria-labelledby="wsai-heading">
+      <h2 id="wsai-heading">WSAI, IIT Madras</h2>
+
+      <article id="agni" class="entry">
+        <h3>AGNI: Flame-Front Tracking</h3>
+        <p class="entry-meta">
+          Supervisors &amp; Collaborators: Prof. Patanjali SLPSK<sup>1</sup>, Prof. Rajavasanth Rajasegar<sup>2</sup>, Shruthi B<sup>1</sup>, Sungho Y<sup>2</sup>, Swarnamugi R<sup>3</sup>
+          (<sup>1</sup>WSAI, IIT Madras; <sup>2</sup>Colorado School of Mines; <sup>3</sup>Independent Researcher)
+        </p>
+        <p>
+          AGNI 2.0 tracks flame fronts in high-speed combustion images using a U-Net with a ResNet50 backbone, validated
+          in parallel against an edge detector. It improved boundary IoU by ~5% over the previous AGNI model.
+        </p>
+        <p>
+          AGNI 2.1 models the G-equation for a 2D spherical flame front as a PDE loss in a PINN. It improved boundary
+          IoU by ~15% over the earlier data-driven pipeline and generalized across flame types with sparse training
+          data, and we are continuing to validate it across more flame conditions.
+        </p>
+      </article>
+
+      <article id="quantization" class="entry">
+        <h3>Post-Training Quantization for PINNs</h3>
+        <p class="entry-meta">Supervisor &amp; Collaborator: Prof. Patanjali SLPSK and Shruthi B (WSAI, IIT Madras)</p>
+        <p>
+          We are co-developing post-training quantization for PINNs that combines AdaRound weight quantization with a
+          Stochastic Taylor Derivative Estimator. Tested on the heat, Burgers’, and Navier–Stokes equations on a
+          Raspberry Pi 5, it achieves 3.25× compression and ~2× faster inference at ~10% error.
+        </p>
+      </article>
+
+      <article id="fluid-simulation" class="entry">
+        <h3>PINN Fluid-Simulation Pipeline</h3>
+        <p class="entry-meta">Supervisors &amp; Collaborators: Prof. Patanjali SLPSK, Prof. Arun Balajee Vasudevan, and Shruthi B (WSAI, IIT Madras)</p>
+        <p>
+          I am building a PINN pipeline that generates fluid particles constrained by the Navier–Stokes equations. The
+          pipeline is aimed first at graphics and then at environments for robot and drone training, targeting lower
+          compute and manual effort than tools such as Blender and MuJoCo.
+        </p>
+      </article>
+    </section>
+
+    <section aria-labelledby="earlier-heading">
+      <h2 id="earlier-heading">Earlier Work at CNS and CIT</h2>
+
+      <article id="cns" class="entry">
+        <h3>Centre for Non-Linear Sciences (CNS), CIT</h3>
+        <p class="entry-meta">Junior Researcher · Mar 2023 – Jul 2025</p>
+        <p>
+          I built a PINN for the heat equation and simulated nonlinear dynamical systems in Julia to study chaos and
+          stability. I also developed lightweight PINN weather-estimation models for data-sparse conditions on projects
+          with private solar firms.
+        </p>
+      </article>
+
+      <article id="cit" class="entry">
+        <h3>Chennai Institute of Technology</h3>
+        <p class="entry-meta">Research Intern · Feb 2025 – Jul 2025 · With the Mechanical and Electronics departments
+        </p>
+        <p>
+          I built a hybrid VAE-GAN for image synthesis, combining the latent-space structure of a VAE with adversarial
+          training to improve image quality. I also developed an LSTM-based fuel-map generator that predicts engine fuel
+          ratios from sequential operating data.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>Last updated: December 2026</span>
+      <a href="mailto:krishnaa14405@gmail.com">krishnaa14405@gmail.com</a>
+    </div>
+  </footer>
+</body>
+
+</html>
